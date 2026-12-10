@@ -1,0 +1,12 @@
+{
+  "name": "automationexercise-smoke",
+  "private": true,
+  "scripts": {
+    "test:smoke": "playwright test --grep @smoke",
+    "test:login": "playwright test --grep @login",
+    "test:cart": "playwright test --grep @cart",
+    "test:checkout": "playwright test --grep @checkout",
+    "test:chromium": "playwright test --grep @smoke --project=chromium"
+  },
+  "devDependencies": { "@playwright/test": "^1.45.0" }
+}

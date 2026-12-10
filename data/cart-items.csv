@@ -1,0 +1,7 @@
+scenario,product_id,name,price,quantity
+single,1,Blue Top,500,1
+multi,1,Blue Top,500,1
+multi,2,Men Tshirt,400,2
+multi,3,Sleeveless Dress,1000,3
+bulk,4,Stylish Dress,1500,5
+bulk,6,Summer White Top,400,10
